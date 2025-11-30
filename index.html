@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Portfolio</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR / HEADER -->
+  <header class="py-3 px-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="brand">
+        Anushka*<br>Raina
+      </div>
+      <nav>
+        <ul class="nav gap-4">
+          <li class="nav-item"><a class="nav-link small-link" href="#about">ABOUT ME</a></li>
+          <li class="nav-item"><a class="nav-link small-link" href="#works">WORKS</a></li>
+          <li class="nav-item"><a class="nav-link small-link" href="#connect">CONNECT</a></li>
+        </ul>
+      </nav>
+      <a href="#connect" class="contact-link">Contact me ↗</a>
+    </div>
+  </header>
+
+  <!--  INTRO SECTION -->
+  <section id="hero" class="py-5 px-4">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1 class="hero-title">Your Hero Title Here</h1>
+          <p class="hero-text">
+            A paragraph inspired by your Figma – talk about your design philosophy, projects, or introduction.
+          </p>
+          <a href="#works" class="btn btn-outline-primary hero-btn">View My Work</a>
+        </div>
+        <div class="col-lg-6">
+          <img src="IMG/hero-image.png" alt="Hero image" class="img-fluid hero-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS / PROJECTS SECTION -->
+  <section id="works" class="py-5 px-4 bg-light">
+    <div class="container">
+      <h2 class="section-heading">My Projects</h2>
+      <div class="row gy-4">
+        <!-- Example project card -->
+        <div class="col-md-6">
+          <div class="card project-card">
+            <img src="IMG/project1.png" class="card-img-top" alt="Project 1">
+            <div class="card-body">
+              <h5 class="card-title">Project One</h5>
+              <p class="card-text">Short description of the project.</p>
+              <a href="#" class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card project-card">
+            <img src="IMG/project2.png" class="card-img-top" alt="Project 2">
+            <div class="card-body">
+              <h5 class="card-title">Project Two</h5>
+              <p class="card-text">Short description of the project.</p>
+              <a href="#" class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Add more cards similarly -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-5 px-4">
+    <div class="container">
+      <h2 class="section-heading">About Me</h2>
+      <p class="about-text">
+        Write about yourself — design background, what you do, how you think, what inspires you.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONNECT / CONTACT SECTION -->
+  <section id="connect" class="py-5 px-4 bg-white">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6">
+          <h3 class="connect-heading">Let’s Connect!</h3>
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control custom-input" placeholder="Name" />
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control custom-input" placeholder="Email" />
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control custom-input" rows="4" placeholder="Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+        </div>
+
+        <div class="col-md-6 d-flex flex-column justify-content-center align-items-start social-col">
+          <a href="#" class="social-link">LinkedIn</a>
+          <a href="#" class="social-link">Instagram</a>
+          <a href="#" class="social-link">Behance</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 text-center">
+    &copy; 2025 Anushka Raina
+  </footer>
+
+</body>
+</html>
